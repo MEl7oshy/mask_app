@@ -1,0 +1,5 @@
+enum DetectionStatus {
+  verified,
+  failed,
+}
+
